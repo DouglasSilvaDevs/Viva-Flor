@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f1e6">
+  <meta name="description" content="Cardápio de mesa do Viva Flor Galeto. Explore os pratos e monte um pedido de demonstração.">
+  <title>Viva Flor Galeto · Cardápio de mesa</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/cardapio.css">
+  <script src="js/paginas.js" defer></script>
+  <script src="js/detalhes.js" defer></script>
+  <script src="js/cardapio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#cardapio">Ir para os pratos</a>
+  <header class="mast">
+    <div class="mast-inner shell">
+      <a class="brand" href="#inicio" aria-label="Viva Flor, início do cardápio"><img src="assets/imagens/viva-flor.webp?v=6382a710" alt="Viva Flor" width="140" height="40"></a>
+      <span class="mast-title">Cardápio de mesa</span>
+      <div class="mast-status">
+        <button type="button" class="table-tag" data-action="table"><span data-icon="table" aria-hidden="true"></span><span id="current-table">Definir mesa</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="inicio" class="layout shell">
+    <article class="book" id="cardapio" aria-label="Cardápio da casa">
+      <div class="paper-banner" aria-hidden="true"></div>
+      <nav class="index" aria-label="Índice do cardápio">
+        <span class="index-label">Índice</span>
+        <div class="index-links"></div>
+      </nav>
+      <div id="sections"></div>
+      <footer class="book-foot"><span aria-hidden="true">✦</span> Fim do cardápio <span aria-hidden="true">✦</span></footer>
+    </article>
+    <aside class="side" aria-label="Pedido da mesa">
+      <div class="ticket">
+        <div class="ticket-kicker"><span class="ticket-icon" data-icon="receipt" aria-hidden="true"></span><span id="ticket-table">Mesa não informada</span><span class="ticket-rule"></span></div>
+        <h2>Seu pedido</h2>
+        <div id="side-content"></div>
+      </div>
+      <button type="button" class="last-link" id="side-last" hidden><span data-icon="history"></span>Última comanda</button>
+    </aside>
+  </main>
+  <footer class="end shell"><span>Viva Flor Galeto</span><span>Cardápio de demonstração</span><button type="button" class="last-link" id="foot-last" hidden>Última comanda</button></footer>
+  <div class="dock" id="dock"></div>
+  <div class="notice" id="notice" role="status" aria-live="polite"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-card" id="panel"></div></dialog>
+  <div id="printout"></div>
+  <noscript>Ative o JavaScript no navegador para montar um pedido de teste.</noscript>
+</body>
+</html>
